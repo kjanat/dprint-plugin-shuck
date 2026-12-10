@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: kjanat/beepboop/actions/begin@v1
         id: release
-        with: { execution-id: "${{ inputs.beepboop_execution_id }}", stream: main, operation: promote }
+        with: { execution-id: "${{ inputs.beepboop_execution_id }}", stream: main, operation: release }
 
   validate:
     needs: begin
@@ -34,7 +34,7 @@ jobs:
     steps:
       - uses: kjanat/beepboop/actions/begin@v1
         id: release
-        with: { execution-id: "${{ inputs.beepboop_execution_id }}", stream: main, operation: promote }
+        with: { execution-id: "${{ inputs.beepboop_execution_id }}", stream: main, operation: release }
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { ref: "${{ needs.begin.outputs.source-sha }}", fetch-depth: 0, persist-credentials: false }
       - parallel:
