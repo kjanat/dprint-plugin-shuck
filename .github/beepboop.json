@@ -4,7 +4,10 @@
   "streams": {
     "main": {
       "versionScope": "one-for-stream",
-      "versionSource": { "kind": "tags", "prefix": "" },
+      "versionSource": {
+        "kind": "tags",
+        "prefix": ""
+      },
       "versionFiles": [
         {
           "path": "Cargo.toml",
@@ -28,7 +31,7 @@
           "mode": "dispatch"
         }
       },
-      "promote": {
+      "release": {
         "publishWhen": "approved-in-beepboop",
         "workflow": {
           "file": "publish-release.yml",
