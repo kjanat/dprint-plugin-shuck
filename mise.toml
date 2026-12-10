@@ -21,11 +21,10 @@ wasm_input  = "target/artifacts/plugin.wasm"
 wasm_output = "plugin.wasm"
 
 [settings]
-minimum_release_age                            = "0s"
-experimental                                   = true
-prereleases                                    = true
-idiomatic_version_file_enable_tools            = ["go"]
-idiomatic_version_file_ignore_minimum_versions = true
+minimum_release_age                 = "0s"
+experimental                        = true
+prereleases                         = true
+idiomatic_version_file_enable_tools = ["go"]
 
 [deps.deno]
 auto = true

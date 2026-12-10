@@ -1,7 +1,6 @@
 {
-	"extends": "https://cdn.jsdelivr.net/gh/kjanat/kjanat@master/configs/dprint.remote.json",
+	"$schema": "https://raw.githubusercontent.com/kjanat/kjanat/refs/heads/master/schemas/dprint.schema.json",
+	"extends": "https://raw.githubusercontent.com/kjanat/kjanat/refs/heads/master/configs/dprint.remote.json",
 	"excludes": ["tests/fixtures/**"],
-	"plugins": [
-		"https://plugins.dprint.dev/kjanat/tombi-0.1.1.wasm"
-	]
+	"exec": { "playWithFire": true }
 }
