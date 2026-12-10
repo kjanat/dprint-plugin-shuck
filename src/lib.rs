@@ -28,6 +28,7 @@ impl SyncPluginHandler<Configuration> for PluginHandler {
             version: env!("CARGO_PKG_VERSION").into(),
             config_key: "shuck".into(),
             supports_range_formatting: false,
+            skip_stable_format: false,
             help_url: env!("CARGO_PKG_REPOSITORY").into(),
             config_schema_url: format!("{}/{}/schema.json", proxy_url(), env!("CARGO_PKG_VERSION")),
             update_url: Some(format!("{}/latest.json", proxy_url())),
